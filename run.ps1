@@ -923,7 +923,7 @@ function InstallPcm {
 }
 
 function InstallPcKSeF {
-    $uri = "https://pobierz.insoft.com.pl/PC-Market7/Wersja_aktualna/pcksef-x64.exe"
+    $uri = "https://pobierz.insoft.com.pl/PcKSeF%20Server/Wersja_aktualna/pcksef-x64.exe"
     $installerPath = Join-Path $installPath (Split-Path $uri -Leaf)
     Get-File -Uri $uri -OutFile $installerPath
     Start-Process -FilePath $installerPath -Verb RunAs -Wait -ArgumentList "--installer-language pl"
